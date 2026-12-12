@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111f" />
+    <title>Signal — Company Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#top" aria-label="Signal home"><span class="brand-mark">S</span><span>signal<span class="terminal-suffix"> / IQ</span></span></a>
+        <div class="terminal-status"><span class="live-led"></span> MARKET OPEN <b>IST 09:31:42</b></div>
+        <nav aria-label="Primary navigation">
+          <a class="nav-item active" href="#overview"><span>◈</span>Overview</a>
+          <a class="nav-item" href="#news"><span>↗</span>News radar</a>
+          <a class="nav-item" href="#financials"><span>⌁</span>Financials</a>
+          <a class="nav-item" href="#value-chain"><span>◇</span>Value chain</a>
+          <a class="nav-item" href="#benchmark"><span>◫</span>Benchmarking</a>
+          <a class="nav-item" href="#management"><span>♙</span>Leadership</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="coverage-label">COVERAGE</div>
+          <div class="coverage"><i></i><span>Open web</span></div>
+          <div class="coverage"><i></i><span>Filings & releases</span></div>
+          <div class="coverage"><i></i><span>Company sources</span></div>
+        </div>
+      </aside>
+
+      <main id="top">
+        <div class="ticker-tape" aria-label="Market ticker"><span>INDIA VIX <b class="down">12.84 −0.31%</b></span><span>NIFTY 50 <b class="up">24,912.30 +0.42%</b></span><span>SENSEX <b class="up">81,505.44 +0.36%</b></span><span>USD/INR <b>84.6300</b></span><span>BRENT <b class="down">$73.18 −0.52%</b></span><span>GOLD <b class="up">₹76,310 +0.21%</b></span></div>
+        <header class="topbar">
+          <button class="menu-button" aria-label="Open menu">☰</button>
+          <form id="searchForm" class="search-bar">
+            <span>⌕</span><input id="companyInput" aria-label="Company name" value="Tata Motors" placeholder="Type company, group or ticker" />
+            <kbd>⌘ K</kbd><button type="submit">GO</button>
+          </form>
+          <button class="icon-button" title="Save company">☆</button>
+          <div class="avatar">RK</div>
+        </header>
+
+        <section id="overview" class="hero section-anchor">
+          <div>
+            <p class="eyebrow">EQUITY RESEARCH / INDIA / AUTO</p>
+            <h1 id="companyName">Tata Motors</h1>
+            <p class="company-meta" id="companyMeta">Automobiles · NSE: TATAMOTORS · Tata Group</p>
+          </div>
+          <div class="hero-actions"><button class="button-secondary" id="exportBtn">⇩ PRINT / EXPORT</button><button class="button-primary" id="refreshBtn">↻ UPDATE</button></div>
+        </section>
+
+        <section class="signal-strip" aria-label="Company status">
+          <div><span class="signal-label">Market cap</span><strong id="marketCap">₹ 2.76T</strong><small id="marketCapNote">as of latest close</small></div>
+          <div><span class="signal-label">Latest result</span><strong id="resultPeriod">Q2 FY25</strong><small id="resultNote">Reported 8 Nov 2024</small></div>
+          <div><span class="signal-label">News pulse</span><strong id="newsPulse">High</strong><small id="newsNote">18 material mentions / 7d</small></div>
+          <div><span class="signal-label">Watchlist</span><strong id="watchlist">3</strong><small>active signals</small></div>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel insight-panel">
+          <div class="panel-heading"><div><p class="eyebrow">EXECUTIVE READOUT</p><h2>What matters now</h2></div><span class="live-dot">● LIVE</span></div>
+            <div id="readout" class="readout">
+              <p><b>Demand momentum:</b> JLR’s premium mix and India PV volume remain the central earnings drivers.</p>
+              <p><b>Margin watch:</b> Commodity, FX and product-mix movements are the leading variables for the next quarter.</p>
+              <p><b>Strategic signal:</b> EV investments and platform partnerships are shaping the medium-term capital-allocation story.</p>
+            </div>
+            <div class="source-row"><span>Generated from</span><span>company filings</span><span>market data</span><span>web coverage</span></div>
+          </article>
+          <article class="panel radar-panel">
+            <div class="panel-heading"><div><p class="eyebrow">SENTIMENT RADAR</p><h2>Conversation mix</h2></div><button class="text-button">7 days⌄</button></div>
+            <div class="radar-wrap"><div class="radar"><div class="radar-core">62<span>/100</span></div></div><div class="radar-legend"><p><i class="positive"></i>Positive <b>46%</b></p><p><i class="neutral"></i>Neutral <b>39%</b></p><p><i class="negative"></i>Negative <b>15%</b></p></div></div>
+          </article>
+        </section>
+
+        <section id="news" class="section-anchor content-section">
+          <div class="section-title"><div><p class="eyebrow">OPEN-WEB MONITORING</p><h2>News radar</h2><p class="subtle">Ranked coverage from publishers, company releases and regulatory sources.</p></div><div class="filter-pills"><button class="pill active">All</button><button class="pill">Company</button><button class="pill">Industry</button><button class="pill">People</button></div></div>
+          <div id="newsList" class="news-list"></div>
+          <p id="newsStatus" class="status-text">Showing curated starter coverage. Refresh sources to fetch live open-web headlines.</p>
+        </section>
+
+        <section id="financials" class="section-anchor content-section">
+          <div class="section-title"><div><p class="eyebrow">REPORTED PERFORMANCE</p><h2>Financial summary</h2><p class="subtle">Published results only. Toggle the reporting entity to compare scope.</p></div><div class="entity-toggle"><button class="entity active" data-entity="consolidated">Consolidated</button><button class="entity" data-entity="standalone">Standalone</button></div></div>
+          <div id="financialCards" class="metric-grid"></div>
+          <article class="panel table-panel"><div class="panel-heading"><h3>Latest reported periods</h3><span class="data-tag">₹ crore</span></div><div class="table-scroll"><table><thead><tr><th>Metric</th><th>Latest quarter</th><th>Prior quarter</th><th>Latest FY</th><th>YoY / FY</th></tr></thead><tbody id="financialTable"></tbody></table></div><div class="filing-note">Numbers are labelled as reported and should be verified against the linked primary filing before investment use.</div></article>
+        </section>
+
+        <section id="value-chain" class="section-anchor content-section">
+          <div class="section-title"><div><p class="eyebrow">BUSINESS MODEL MAP</p><h2>Value chain</h2><p class="subtle">Where value is created, who supplies it, and who ultimately pays.</p></div></div>
+          <div id="valueChain" class="chain-grid"></div>
+        </section>
+
+        <section id="benchmark" class="section-anchor content-section">
+          <div class="section-title"><div><p class="eyebrow">SECTOR CONTEXT</p><h2>Peer benchmark</h2><p class="subtle" id="industryLine">Global automotive OEMs · India passenger vehicles</p></div><button class="button-secondary">Edit peer set</button></div>
+          <article class="panel table-panel"><div class="table-scroll"><table class="benchmark-table"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>EBITDA margin</th><th>EV strategy</th><th>Signal</th></tr></thead><tbody id="benchmarkTable"></tbody></table></div></article>
+        </section>
+
+        <section id="management" class="section-anchor content-section management-section">
+          <div class="section-title"><div><p class="eyebrow">GOVERNANCE & PEOPLE</p><h2>Management watch</h2><p class="subtle">Key people, organisational context and material management-related signals.</p></div></div>
+          <div id="managementGrid" class="management-grid"></div>
+        </section>
+        <footer>Signal is a research workspace, not investment advice. Sources are time-stamped and should be independently verified.</footer>
+      </main>
+    </div>
+    <template id="newsTemplate"><article class="news-item"><div class="news-time"></div><div class="news-main"><div class="news-tags"></div><a class="news-title" target="_blank" rel="noopener"></a><p class="news-summary"></p><div class="news-source"></div></div><span class="news-score"></span></article></template>
+    <script src="app.js"></script>
+  </body>
+</html>
